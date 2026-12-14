@@ -1,0 +1,10 @@
+{
+  "ports": "tymon/jwt-auth",
+  "parity": "partial",
+  "missing": [
+    "Swappable JWT, auth and storage providers (providers.jwt, providers.auth, providers.storage)",
+    "Legacy OpenSSL encrypted private keys (Proc-Type: 4,ENCRYPTED)",
+    "2048-bit minimum check for RSA keys",
+    "jwt:secret updating the running configuration in memory"
+  ]
+}
